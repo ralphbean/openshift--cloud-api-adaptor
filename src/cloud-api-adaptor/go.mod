@@ -7,7 +7,7 @@ toolchain go1.24.6
 require (
 	github.com/Azure/azure-sdk-for-go/sdk/azcore v1.18.0
 	github.com/Azure/azure-sdk-for-go/sdk/azidentity v1.10.1
-	github.com/IBM-Cloud/bluemix-go v0.0.0-20250818082648-8ebc393b4b26
+	github.com/IBM-Cloud/bluemix-go v0.0.0-20250912140913-e279174fe80b
 	github.com/IBM-Cloud/power-go-client v1.11.0 // indirect
 	github.com/IBM/go-sdk-core/v5 v5.19.1
 	github.com/IBM/platform-services-go-sdk v0.81.1 // indirect
